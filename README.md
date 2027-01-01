@@ -19,7 +19,7 @@ B.Sc. Computer Science with Data Analytics (2024–2027) · KPR College of Arts 
 I am an undergraduate Computer Science and Data Analytics student passionate about building scalable web applications, RESTful backend services, and data-driven solutions. I focus on writing clean, maintainable code and delivering end-to-end full-stack applications.
 
 - **Education:** B.Sc. Computer Science with Data Analytics (2024–2027), KPR College of Arts Science and Research
-- **Experience:** Intern at **Sparkout Tech Solutions Pvt. Ltd.**
+- **Experience:** 21 Days Internship at **Sparkout Tech Solutions Pvt. Ltd.**
 - **Technical Interests:** Full-Stack Development, Backend Development, Software Engineering, and Data Analytics
 
 ---
@@ -56,7 +56,7 @@ I am an undergraduate Computer Science and Data Analytics student passionate abo
 
 ## Experience & Certifications
 
-- **MERN Stack Internship (3 Weeks)** — *Sparkout Tech Solutions Pvt. Ltd.* (22 June 2026 – 13 July 2026) · [View Certificate](https://github.com/tulasip682-wq/tulasip682-wq/blob/main/certificates/sparkout-internship-certificate.pdf)  
+- **MERN Stack Internship (21 Days)** — *Sparkout Tech Solutions Pvt. Ltd.* (22 June 2026 – 13 July 2026) · [View Certificate](https://github.com/tulasip682-wq/tulasip682-wq/blob/main/certificates/sparkout-internship-certificate.pdf)  
   Gained hands-on experience in MongoDB, Express.js, React.js, Node.js, and REST APIs; built and tested web application features involving CRUD operations, authentication, and backend integration.
 - **Fundamentals of Web Development** — *IBM SkillsBuild* (20 Nov 2025) · [View Certificate](https://github.com/tulasip682-wq/tulasip682-wq/blob/main/certificates/ibm-web-development-certificate.pdf)
 - **Java (Basic)** — *HackerRank* (21 May 2026) · [View Certificate](https://github.com/tulasip682-wq/tulasip682-wq/blob/main/certificates/hackerrank-java-basic-certificate.pdf)
