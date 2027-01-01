@@ -7,7 +7,8 @@
 B.Sc. Computer Science with Data Analytics (2024–2027) · KPR College of Arts Science and Research
 
 [![GitHub](https://img.shields.io/badge/GitHub-tulasip682--wq-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tulasip682-wq)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://tulasi-priya-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tulasip682-wq/Professional-Portfolio)
+[![Visit Site](https://img.shields.io/badge/Visit%20Site-Live-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://tulasi-priya-portfolio.vercel.app/)
 [![Resume](https://img.shields.io/badge/Resume-View%20PDF-2EA44F?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1mICUt9T5FtUJV4f_zh9P2TGhMcY7RiU1/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tulasi-priya-g-0bb183321/)
 
