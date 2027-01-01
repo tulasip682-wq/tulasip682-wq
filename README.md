@@ -57,7 +57,7 @@ I am an undergraduate Computer Science and Data Analytics student passionate abo
 
 ## Experience & Certifications
 
-- **MERN Stack Internship (3 Weeks)** — *Sparkout Tech Solutions Pvt. Ltd.* (22 June 2026 – 13 July 2026) · [View Certificate](https://github.com/tulasip682-wq/tulasip682-wq/blob/main/certificates/sparkout-internship-certificate.pdf)  
+- **MERN Stack Internship (3 Weeks)** — *Sparkout Tech Solutions Pvt. Ltd.* (22 June 2026 – 13 July 2026)  
   Gained hands-on experience in MongoDB, Express.js, React.js, Node.js, and REST APIs; built and tested web application features involving CRUD operations, authentication, and backend integration.
 - **Fundamentals of Web Development** — *IBM SkillsBuild*
 - **Java (Basic)** — *HackerRank*
